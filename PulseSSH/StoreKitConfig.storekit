@@ -1,0 +1,39 @@
+// StoreKitConfig.storekit
+// Local testing configuration for PulseSSH Lifetime Pro purchase
+
+{
+  "identifier" : "E27814C4",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "7.99",
+      "familyShareable" : false,
+      "internalID" : "011B1E87",
+      "localizations" : [
+        {
+          "description" : "Unlock unlimited profiles, snippets and tools.",
+          "displayName" : "PulseSSH Pro Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.hari.PulseSSH.pro",
+      "referenceName" : "Pro Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_syncProfileTextOnVolumes" : true
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

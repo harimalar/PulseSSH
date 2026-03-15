@@ -1,0 +1,8 @@
+.DS_Store
+.DerivedData/
+build/
+*.dmg
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+

@@ -1,0 +1,749 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19BCE1C0F086429091AADF69 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71EB9F60F59347A4A6547E27 /* StoreManager.swift */; };
+		1A7B4D2A2F27441A8D4C11E1 /* CloudSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A7B4D2A2F27441A8D4C11E2 /* CloudSyncService.swift */; };
+		22C2F3FE197B418F870084E1 /* BookmarkTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C2F3FE197B418F870084E2 /* BookmarkTarget.swift */; };
+		22C2F3FE197B418F870084E3 /* TargetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C2F3FE197B418F870084E4 /* TargetsView.swift */; };
+		285FF8D6FF6049F885E0F540 /* SSHSnippet.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF4CD994CF24935ADBD71CF /* SSHSnippet.swift */; };
+		2E38F93B18DA4593BFE871E7 /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66F26D1BA75F4DDD873E0B9A /* ToolsView.swift */; };
+		3D58E8B905BB469789140C78 /* NetworkToolsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97762B0B0274C70B8F38AF3 /* NetworkToolsViews.swift */; };
+		41FA474AB6B27F69C234065A /* NotesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D447868A83ADEF605E74DD /* NotesStore.swift */; };
+		42234456B0AFE6F313CDC6BE /* TargetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B2408693AA823599C67DF4 /* TargetStore.swift */; };
+		52D4DFFD0C9F4AFBA7FA9FDE /* SnippetEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3165937F345407D955F4245 /* SnippetEditorSheet.swift */; };
+		5B7D9FFCE44B4C53956CA10A /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A627A126D3654328A36936EC /* PaywallView.swift */; };
+		620142218C85DBE996CED131 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B5C41399A6A0603C73942E9 /* Note.swift */; };
+		7348CDA703FE49899C4C17AC /* SelectedTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C53C1C40F4D4966B6A7C6E7 /* SelectedTool.swift */; };
+		799E07E6A23B4BD89FB11E47 /* LocalShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8BA8A269166430B8E7A7940 /* LocalShellView.swift */; };
+		85E514CFCD1544A5A9B684D7 /* TabbedWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D13E7D0A9AA427A9E6B1705 /* TabbedWorkspaceView.swift */; };
+		97CE5FE32F5F1F7200FBB984 /* TerminalSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CE5FE12F5F1F7200FBB984 /* TerminalSessionView.swift */; };
+		97CE5FE42F5F1F7200FBB984 /* TerminalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CE5FE22F5F1F7200FBB984 /* TerminalView.swift */; };
+		97CE5FE82F5F21BF00FBB984 /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = 97CE5FE72F5F21BF00FBB984 /* SwiftTerm */; };
+		97D1DDE92F66379C00F3E827 /* BackupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C216E8EE517D4A699838FC89 /* BackupStore.swift */; };
+		97D1DDEA2F66379C00F3E827 /* BrowserBookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000009 /* BrowserBookmarkStore.swift */; };
+		97D1DDEB2F66379C00F3E827 /* BrowserBookmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000007 /* BrowserBookmark.swift */; };
+		97D1DDEC2F66379C00F3E827 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000005 /* BrowserView.swift */; };
+		97D1DDED2F66379C00F3E827 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000003 /* WebView.swift */; };
+		97D1DDEE2F66379C00F3E827 /* CommandCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000001 /* CommandCenterView.swift */; };
+		97D1DDEF2F66379C00F3E827 /* NetworkToolsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97762B0B0274C70B8F38AF3 /* NetworkToolsViews.swift */; };
+		97D1DDF02F66379C00F3E827 /* SelectedTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C53C1C40F4D4966B6A7C6E7 /* SelectedTool.swift */; };
+		97D1DDF12F66379C00F3E827 /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66F26D1BA75F4DDD873E0B9A /* ToolsView.swift */; };
+		97D1DDF22F66379C00F3E827 /* ToolDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 038101204FE94F92BC603B5A /* ToolDetailView.swift */; };
+		9853A0A3657043318C1E2D5F /* BackupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C216E8EE517D4A699838FC89 /* BackupStore.swift */; };
+		A10000000000000000000001 /* PulseSSHApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* PulseSSHApp.swift */; };
+		A10000000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* AppDelegate.swift */; };
+		A10000000000000000000003 /* SSHAuthMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* SSHAuthMethod.swift */; };
+		A10000000000000000000004 /* SSHProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* SSHProfile.swift */; };
+		A10000000000000000000005 /* SSHTunnel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* SSHTunnel.swift */; };
+		A10000000000000000000006 /* SSHKnownHostEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* SSHKnownHostEntry.swift */; };
+		A10000000000000000000007 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* ProfileStore.swift */; };
+		A10000000000000000000008 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* KeychainService.swift */; };
+		A10000000000000000000009 /* SSHConfigParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* SSHConfigParser.swift */; };
+		A1000000000000000000000A /* SSHConfigGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* SSHConfigGenerator.swift */; };
+		A1000000000000000000000B /* TerminalLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* TerminalLauncher.swift */; };
+		A1000000000000000000000C /* ImportExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* ImportExportService.swift */; };
+		A1000000000000000000000D /* KnownHostsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* KnownHostsService.swift */; };
+		A1000000000000000000000E /* ProfileListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* ProfileListViewModel.swift */; };
+		A1000000000000000000000F /* ProfileEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* ProfileEditorViewModel.swift */; };
+		A10000000000000000000010 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* SettingsViewModel.swift */; };
+		A10000000000000000000011 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* OnboardingViewModel.swift */; };
+		A10000000000000000000012 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* OnboardingView.swift */; };
+		A10000000000000000000013 /* MainSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* MainSplitView.swift */; };
+		A10000000000000000000014 /* ProfileListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* ProfileListView.swift */; };
+		A10000000000000000000015 /* ProfileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* ProfileDetailView.swift */; };
+		A10000000000000000000016 /* ProfileEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* ProfileEditorView.swift */; };
+		A10000000000000000000017 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* SettingsView.swift */; };
+		A10000000000000000000018 /* KnownHostsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* KnownHostsView.swift */; };
+		A10000000000000000000019 /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* CommandPaletteView.swift */; };
+		A1000000000000000000001A /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* EmptyStateView.swift */; };
+		A1000000000000000000001B /* ValidationMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* ValidationMessageView.swift */; };
+		A1000000000000000000001C /* TagChipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* TagChipView.swift */; };
+		A1000000000000000000001D /* Container.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001D /* Container.swift */; };
+		A1000000000000000000001E /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001E /* Info.plist */; };
+		A1000000000000000000001F /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001F /* libsqlite3.tbd */; };
+		A10000000000000000000020 /* SSHConfigParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000020 /* SSHConfigParserTests.swift */; };
+		A10000000000000000000021 /* SSHConfigGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000021 /* SSHConfigGeneratorTests.swift */; };
+		A10000000000000000000023 /* SettingsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000023 /* SettingsTab.swift */; };
+		A10000000000000000000024 /* ForwardingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000024 /* ForwardingStore.swift */; };
+		A10000000000000000000025 /* ForwardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000025 /* ForwardingView.swift */; };
+		A10000000000000000000026 /* ForwardingEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000026 /* ForwardingEditorView.swift */; };
+		A6A1BC82E8B54A6F910D87A5 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871DEFC1F0054F5786F6D784 /* SessionManager.swift */; };
+		A90010000000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A90010000000000000000001 /* Assets.xcassets */; };
+		A90011000000000000000002 /* CommandCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000001 /* CommandCenterView.swift */; };
+		A90011000000000000000004 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000003 /* WebView.swift */; };
+		A90011000000000000000006 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000005 /* BrowserView.swift */; };
+		A90011000000000000000008 /* BrowserBookmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000007 /* BrowserBookmark.swift */; };
+		A90011000000000000000010 /* BrowserBookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90011000000000000000009 /* BrowserBookmarkStore.swift */; };
+		B7BA4CC2BF5A6DC4316DF5AA /* NotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5B4E0DBB3B818B991C6A72 /* NotesView.swift */; };
+		DA8136C0EE694AC4A4890139 /* ActiveSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CF9BF59ED3A4F5A8026B08C /* ActiveSession.swift */; };
+		E15B60455BF44B83AFC80908 /* SnippetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96F05C5E3284E438F7BE4FA /* SnippetsView.swift */; };
+		E301FC8396974535936EC5C2 /* ToolDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 038101204FE94F92BC603B5A /* ToolDetailView.swift */; };
+		F83FCE3B62AC4EDFA669C774 /* SnippetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00CB93FA5AD04584A0150347 /* SnippetStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A80000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A70000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = PulseSSH;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00CB93FA5AD04584A0150347 /* SnippetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetStore.swift; sourceTree = "<group>"; };
+		038101204FE94F92BC603B5A /* ToolDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ToolDetailView.swift; sourceTree = "<group>"; };
+		1A7B4D2A2F27441A8D4C11E2 /* CloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncService.swift; sourceTree = "<group>"; };
+		22C2F3FE197B418F870084E2 /* BookmarkTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BookmarkTarget.swift; path = PulseSSH/Models/BookmarkTarget.swift; sourceTree = SOURCE_ROOT; };
+		22C2F3FE197B418F870084E4 /* TargetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TargetsView.swift; path = PulseSSH/Views/TargetsView.swift; sourceTree = SOURCE_ROOT; };
+		2C53C1C40F4D4966B6A7C6E7 /* SelectedTool.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SelectedTool.swift; sourceTree = "<group>"; };
+		45370FC2FE874FA1A8AB628F /* StoreKitConfig.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = StoreKitConfig.storekit; sourceTree = "<group>"; };
+		55D447868A83ADEF605E74DD /* NotesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotesStore.swift; path = PulseSSH/Services/NotesStore.swift; sourceTree = SOURCE_ROOT; };
+		5B5C41399A6A0603C73942E9 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Note.swift; path = PulseSSH/Models/Note.swift; sourceTree = SOURCE_ROOT; };
+		5D13E7D0A9AA427A9E6B1705 /* TabbedWorkspaceView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TabbedWorkspaceView.swift; sourceTree = "<group>"; };
+		66F26D1BA75F4DDD873E0B9A /* ToolsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		71EB9F60F59347A4A6547E27 /* StoreManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
+		7CF9BF59ED3A4F5A8026B08C /* ActiveSession.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ActiveSession.swift; sourceTree = "<group>"; };
+		871DEFC1F0054F5786F6D784 /* SessionManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		8E5B4E0DBB3B818B991C6A72 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotesView.swift; path = PulseSSH/Views/NotesView.swift; sourceTree = SOURCE_ROOT; };
+		97CE5FE12F5F1F7200FBB984 /* TerminalSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalSessionView.swift; sourceTree = "<group>"; };
+		97CE5FE22F5F1F7200FBB984 /* TerminalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalView.swift; sourceTree = "<group>"; };
+		A20000000000000000000000 /* PulseSSH.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PulseSSH.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000001 /* PulseSSHApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseSSHApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* SSHAuthMethod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHAuthMethod.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* SSHProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHProfile.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* SSHTunnel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHTunnel.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* SSHKnownHostEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHKnownHostEntry.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* SSHConfigParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConfigParser.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* SSHConfigGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConfigGenerator.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* TerminalLauncher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalLauncher.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* ImportExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportExportService.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* KnownHostsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostsService.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* ProfileListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileListViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* ProfileEditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileEditorViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* MainSplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainSplitView.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* ProfileListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileListView.swift; sourceTree = "<group>"; };
+		A20000000000000000000015 /* ProfileDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDetailView.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* ProfileEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileEditorView.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A20000000000000000000018 /* KnownHostsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostsView.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* CommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPaletteView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001B /* ValidationMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidationMessageView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001C /* TagChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagChipView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001D /* Container.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Container.swift; sourceTree = "<group>"; };
+		A2000000000000000000001E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2000000000000000000001F /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		A20000000000000000000020 /* SSHConfigParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConfigParserTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000021 /* SSHConfigGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConfigGeneratorTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000022 /* PulseSSHTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PulseSSHTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000023 /* SettingsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTab.swift; sourceTree = "<group>"; };
+		A20000000000000000000024 /* ForwardingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForwardingStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000025 /* ForwardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForwardingView.swift; sourceTree = "<group>"; };
+		A20000000000000000000026 /* ForwardingEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForwardingEditorView.swift; sourceTree = "<group>"; };
+		A627A126D3654328A36936EC /* PaywallView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		A90010000000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A90011000000000000000001 /* CommandCenterView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CommandCenterView.swift; sourceTree = "<group>"; };
+		A90011000000000000000003 /* WebView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		A90011000000000000000005 /* BrowserView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
+		A90011000000000000000007 /* BrowserBookmark.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrowserBookmark.swift; sourceTree = "<group>"; };
+		A90011000000000000000009 /* BrowserBookmarkStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrowserBookmarkStore.swift; sourceTree = "<group>"; };
+		A96F05C5E3284E438F7BE4FA /* SnippetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetsView.swift; sourceTree = "<group>"; };
+		A97762B0B0274C70B8F38AF3 /* NetworkToolsViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkToolsViews.swift; sourceTree = "<group>"; };
+		ABF4CD994CF24935ADBD71CF /* SSHSnippet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHSnippet.swift; sourceTree = "<group>"; };
+		B3165937F345407D955F4245 /* SnippetEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetEditorSheet.swift; sourceTree = "<group>"; };
+		C216E8EE517D4A699838FC89 /* BackupStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BackupStore.swift; sourceTree = "<group>"; };
+		C7B2408693AA823599C67DF4 /* TargetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TargetStore.swift; path = PulseSSH/Services/TargetStore.swift; sourceTree = SOURCE_ROOT; };
+		E8BA8A269166430B8E7A7940 /* LocalShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalShellView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97CE5FE82F5F21BF00FBB984 /* SwiftTerm in Frameworks */,
+				A1000000000000000000001F /* libsqlite3.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		97CE5FE02F5EA8D400FBB984 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001F /* libsqlite3.tbd */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		97CE5FE62F5F21BF00FBB984 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000001 /* PulseSSH */,
+				A40000000000000000000002 /* PulseSSHTests */,
+				A40000000000000000000003 /* Products */,
+				97CE5FE02F5EA8D400FBB984 /* Recovered References */,
+				97CE5FE62F5F21BF00FBB984 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000001 /* PulseSSH */ = {
+			isa = PBXGroup;
+			children = (
+				45370FC2FE874FA1A8AB628F /* StoreKitConfig.storekit */,
+				A40000000000000000000004 /* App */,
+				A40000000000000000000005 /* Models */,
+				A40000000000000000000006 /* Services */,
+				A40000000000000000000007 /* ViewModels */,
+				A40000000000000000000008 /* Views */,
+				A40000000000000000000009 /* DI */,
+				A4000000000000000000000A /* Resources */,
+			);
+			path = PulseSSH;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* PulseSSHTests */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000020 /* SSHConfigParserTests.swift */,
+				A20000000000000000000021 /* SSHConfigGeneratorTests.swift */,
+			);
+			path = PulseSSHTests;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000000 /* PulseSSH.app */,
+				A20000000000000000000022 /* PulseSSHTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* PulseSSHApp.swift */,
+				A20000000000000000000002 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7CF9BF59ED3A4F5A8026B08C /* ActiveSession.swift */,
+				A90011000000000000000007 /* BrowserBookmark.swift */,
+				2C53C1C40F4D4966B6A7C6E7 /* SelectedTool.swift */,
+				A20000000000000000000003 /* SSHAuthMethod.swift */,
+				A20000000000000000000004 /* SSHProfile.swift */,
+				A20000000000000000000005 /* SSHTunnel.swift */,
+				A20000000000000000000006 /* SSHKnownHostEntry.swift */,
+				ABF4CD994CF24935ADBD71CF /* SSHSnippet.swift */,
+				5B5C41399A6A0603C73942E9 /* Note.swift */,
+				22C2F3FE197B418F870084E2 /* BookmarkTarget.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				71EB9F60F59347A4A6547E27 /* StoreManager.swift */,
+				871DEFC1F0054F5786F6D784 /* SessionManager.swift */,
+				C216E8EE517D4A699838FC89 /* BackupStore.swift */,
+				1A7B4D2A2F27441A8D4C11E2 /* CloudSyncService.swift */,
+				A90011000000000000000009 /* BrowserBookmarkStore.swift */,
+				A20000000000000000000024 /* ForwardingStore.swift */,
+				A20000000000000000000007 /* ProfileStore.swift */,
+				A20000000000000000000008 /* KeychainService.swift */,
+				A20000000000000000000009 /* SSHConfigParser.swift */,
+				A2000000000000000000000A /* SSHConfigGenerator.swift */,
+				A2000000000000000000000B /* TerminalLauncher.swift */,
+				A2000000000000000000000C /* ImportExportService.swift */,
+				A2000000000000000000000D /* KnownHostsService.swift */,
+				00CB93FA5AD04584A0150347 /* SnippetStore.swift */,
+				C7B2408693AA823599C67DF4 /* TargetStore.swift */,
+				55D447868A83ADEF605E74DD /* NotesStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000007 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000E /* ProfileListViewModel.swift */,
+				A2000000000000000000000F /* ProfileEditorViewModel.swift */,
+				A20000000000000000000010 /* SettingsViewModel.swift */,
+				A20000000000000000000011 /* OnboardingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000008 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A627A126D3654328A36936EC /* PaywallView.swift */,
+				5D13E7D0A9AA427A9E6B1705 /* TabbedWorkspaceView.swift */,
+				A90011000000000000000005 /* BrowserView.swift */,
+				A90011000000000000000003 /* WebView.swift */,
+				A90011000000000000000001 /* CommandCenterView.swift */,
+				A20000000000000000000026 /* ForwardingEditorView.swift */,
+				A20000000000000000000025 /* ForwardingView.swift */,
+				A20000000000000000000023 /* SettingsTab.swift */,
+				A97762B0B0274C70B8F38AF3 /* NetworkToolsViews.swift */,
+				038101204FE94F92BC603B5A /* ToolDetailView.swift */,
+				66F26D1BA75F4DDD873E0B9A /* ToolsView.swift */,
+				97CE5FE12F5F1F7200FBB984 /* TerminalSessionView.swift */,
+				97CE5FE22F5F1F7200FBB984 /* TerminalView.swift */,
+				A20000000000000000000012 /* OnboardingView.swift */,
+				A20000000000000000000013 /* MainSplitView.swift */,
+				A20000000000000000000014 /* ProfileListView.swift */,
+				A20000000000000000000015 /* ProfileDetailView.swift */,
+				A20000000000000000000016 /* ProfileEditorView.swift */,
+				A20000000000000000000017 /* SettingsView.swift */,
+				A20000000000000000000018 /* KnownHostsView.swift */,
+				A20000000000000000000019 /* CommandPaletteView.swift */,
+				A4000000000000000000000B /* Components */,
+				E8BA8A269166430B8E7A7940 /* LocalShellView.swift */,
+				A96F05C5E3284E438F7BE4FA /* SnippetsView.swift */,
+				B3165937F345407D955F4245 /* SnippetEditorSheet.swift */,
+				8E5B4E0DBB3B818B991C6A72 /* NotesView.swift */,
+				22C2F3FE197B418F870084E4 /* TargetsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000009 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001D /* Container.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000000A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A90010000000000000000001 /* Assets.xcassets */,
+				A2000000000000000000001E /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000000B /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001A /* EmptyStateView.swift */,
+				A2000000000000000000001B /* ValidationMessageView.swift */,
+				A2000000000000000000001C /* TagChipView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* PulseSSH */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A60000000000000000000001 /* Build configuration list for PBXNativeTarget "PulseSSH" */;
+			buildPhases = (
+				A50000000000000000000002 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A50000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PulseSSH;
+			productName = PulseSSH;
+			productReference = A20000000000000000000000 /* PulseSSH.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000000000000000000004 /* PulseSSHTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A60000000000000000000002 /* Build configuration list for PBXNativeTarget "PulseSSHTests" */;
+			buildPhases = (
+				A50000000000000000000005 /* Sources */,
+				A30000000000000000000002 /* Frameworks */,
+				A50000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A50000000000000000000007 /* PBXTargetDependency */,
+			);
+			name = PulseSSHTests;
+			productName = PulseSSHTests;
+			productReference = A20000000000000000000022 /* PulseSSHTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A70000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = A60000000000000000000003 /* Build configuration list for PBXProject "PulseSSH" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000000000000000000000;
+			packageReferences = (
+				97CE5FE52F5F216500FBB984 /* XCRemoteSwiftPackageReference "SwiftTerm" */,
+			);
+			productRefGroup = A40000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* PulseSSH */,
+				A50000000000000000000004 /* PulseSSHTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A50000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A90010000000000000000002 /* Assets.xcassets in Resources */,
+				A1000000000000000000001E /* Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A50000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A50000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B7D9FFCE44B4C53956CA10A /* PaywallView.swift in Sources */,
+				19BCE1C0F086429091AADF69 /* StoreManager.swift in Sources */,
+				1A7B4D2A2F27441A8D4C11E1 /* CloudSyncService.swift in Sources */,
+				85E514CFCD1544A5A9B684D7 /* TabbedWorkspaceView.swift in Sources */,
+				A6A1BC82E8B54A6F910D87A5 /* SessionManager.swift in Sources */,
+				DA8136C0EE694AC4A4890139 /* ActiveSession.swift in Sources */,
+				9853A0A3657043318C1E2D5F /* BackupStore.swift in Sources */,
+				A90011000000000000000010 /* BrowserBookmarkStore.swift in Sources */,
+				A90011000000000000000008 /* BrowserBookmark.swift in Sources */,
+				A90011000000000000000006 /* BrowserView.swift in Sources */,
+				A90011000000000000000004 /* WebView.swift in Sources */,
+				A90011000000000000000002 /* CommandCenterView.swift in Sources */,
+				A10000000000000000000026 /* ForwardingEditorView.swift in Sources */,
+				A10000000000000000000025 /* ForwardingView.swift in Sources */,
+				A10000000000000000000024 /* ForwardingStore.swift in Sources */,
+				A10000000000000000000023 /* SettingsTab.swift in Sources */,
+				3D58E8B905BB469789140C78 /* NetworkToolsViews.swift in Sources */,
+				7348CDA703FE49899C4C17AC /* SelectedTool.swift in Sources */,
+				2E38F93B18DA4593BFE871E7 /* ToolsView.swift in Sources */,
+				E301FC8396974535936EC5C2 /* ToolDetailView.swift in Sources */,
+				A10000000000000000000001 /* PulseSSHApp.swift in Sources */,
+				A10000000000000000000002 /* AppDelegate.swift in Sources */,
+				A10000000000000000000003 /* SSHAuthMethod.swift in Sources */,
+				A10000000000000000000004 /* SSHProfile.swift in Sources */,
+				A10000000000000000000005 /* SSHTunnel.swift in Sources */,
+				A10000000000000000000006 /* SSHKnownHostEntry.swift in Sources */,
+				A10000000000000000000007 /* ProfileStore.swift in Sources */,
+				A10000000000000000000008 /* KeychainService.swift in Sources */,
+				A10000000000000000000009 /* SSHConfigParser.swift in Sources */,
+				A1000000000000000000000A /* SSHConfigGenerator.swift in Sources */,
+				A1000000000000000000000B /* TerminalLauncher.swift in Sources */,
+				A1000000000000000000000C /* ImportExportService.swift in Sources */,
+				A1000000000000000000000D /* KnownHostsService.swift in Sources */,
+				A1000000000000000000000E /* ProfileListViewModel.swift in Sources */,
+				A1000000000000000000000F /* ProfileEditorViewModel.swift in Sources */,
+				A10000000000000000000010 /* SettingsViewModel.swift in Sources */,
+				A10000000000000000000011 /* OnboardingViewModel.swift in Sources */,
+				A10000000000000000000012 /* OnboardingView.swift in Sources */,
+				A10000000000000000000013 /* MainSplitView.swift in Sources */,
+				A10000000000000000000014 /* ProfileListView.swift in Sources */,
+				A10000000000000000000015 /* ProfileDetailView.swift in Sources */,
+				A10000000000000000000016 /* ProfileEditorView.swift in Sources */,
+				A10000000000000000000017 /* SettingsView.swift in Sources */,
+				A10000000000000000000018 /* KnownHostsView.swift in Sources */,
+				A10000000000000000000019 /* CommandPaletteView.swift in Sources */,
+				A1000000000000000000001A /* EmptyStateView.swift in Sources */,
+				A1000000000000000000001B /* ValidationMessageView.swift in Sources */,
+				97CE5FE32F5F1F7200FBB984 /* TerminalSessionView.swift in Sources */,
+				97CE5FE42F5F1F7200FBB984 /* TerminalView.swift in Sources */,
+				A1000000000000000000001C /* TagChipView.swift in Sources */,
+				A1000000000000000000001D /* Container.swift in Sources */,
+				799E07E6A23B4BD89FB11E47 /* LocalShellView.swift in Sources */,
+				E15B60455BF44B83AFC80908 /* SnippetsView.swift in Sources */,
+				285FF8D6FF6049F885E0F540 /* SSHSnippet.swift in Sources */,
+				F83FCE3B62AC4EDFA669C774 /* SnippetStore.swift in Sources */,
+				52D4DFFD0C9F4AFBA7FA9FDE /* SnippetEditorSheet.swift in Sources */,
+				42234456B0AFE6F313CDC6BE /* TargetStore.swift in Sources */,
+				22C2F3FE197B418F870084E1 /* BookmarkTarget.swift in Sources */,
+				22C2F3FE197B418F870084E3 /* TargetsView.swift in Sources */,
+				620142218C85DBE996CED131 /* Note.swift in Sources */,
+				41FA474AB6B27F69C234065A /* NotesStore.swift in Sources */,
+				B7BA4CC2BF5A6DC4316DF5AA /* NotesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A50000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97D1DDE92F66379C00F3E827 /* BackupStore.swift in Sources */,
+				97D1DDEA2F66379C00F3E827 /* BrowserBookmarkStore.swift in Sources */,
+				97D1DDEB2F66379C00F3E827 /* BrowserBookmark.swift in Sources */,
+				97D1DDEC2F66379C00F3E827 /* BrowserView.swift in Sources */,
+				97D1DDED2F66379C00F3E827 /* WebView.swift in Sources */,
+				97D1DDEE2F66379C00F3E827 /* CommandCenterView.swift in Sources */,
+				97D1DDEF2F66379C00F3E827 /* NetworkToolsViews.swift in Sources */,
+				97D1DDF02F66379C00F3E827 /* SelectedTool.swift in Sources */,
+				97D1DDF12F66379C00F3E827 /* ToolsView.swift in Sources */,
+				97D1DDF22F66379C00F3E827 /* ToolDetailView.swift in Sources */,
+				A10000000000000000000020 /* SSHConfigParserTests.swift in Sources */,
+				A10000000000000000000021 /* SSHConfigGeneratorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A50000000000000000000007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* PulseSSH */;
+			targetProxy = A80000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A90000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A90000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A90000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PulseSSH.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 7YP2443K9F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PulseSSH/Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harirajagopalan.pulsessh;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A90000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PulseSSH.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 7YP2443K9F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PulseSSH/Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harirajagopalan.pulsessh;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A90000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/PulseSSH.app/Contents/MacOS/PulseSSH";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pulsessh.app.PulseSSHTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A90000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/PulseSSH.app/Contents/MacOS/PulseSSH";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pulsessh.app.PulseSSHTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A60000000000000000000001 /* Build configuration list for PBXNativeTarget "PulseSSH" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000000000000000000003 /* Debug */,
+				A90000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A60000000000000000000002 /* Build configuration list for PBXNativeTarget "PulseSSHTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000000000000000000005 /* Debug */,
+				A90000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A60000000000000000000003 /* Build configuration list for PBXProject "PulseSSH" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000000000000000000001 /* Debug */,
+				A90000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		97CE5FE52F5F216500FBB984 /* XCRemoteSwiftPackageReference "SwiftTerm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/migueldeicaza/SwiftTerm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		97CE5FE72F5F21BF00FBB984 /* SwiftTerm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 97CE5FE52F5F216500FBB984 /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = SwiftTerm;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A70000000000000000000001 /* Project object */;
+}
